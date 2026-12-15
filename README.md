@@ -38,8 +38,9 @@ Anyone who runs experiments will notice that. Doing something a hundred times at
 
 At ten on the second morning, the ginkgo trees by the campus gate were bright yellow and there was a crosswalk right in front of them. So we did our version of the Beatles, walking across one after another. (I was the director, though, so I stayed behind the camera and never made it into the shot.)
 
-<img src="images/04a-crosswalk.jpg" alt="Beatles-style crossing, take one" width="49%">
-<img src="images/04b-crosswalk.jpg" alt="Beatles-style crossing, take two" width="49%">
+<img src="images/04a-crosswalk.jpg" alt="Beatles-style crossing, take one" width="32%">
+<img src="images/04b-crosswalk.jpg" alt="Beatles-style crossing, take two" width="32%">
+<img src="images/04c-crosswalk.jpg" alt="Beatles-style crossing, take three" width="32%">
 
 *Figure 4. There were four Beatles and five of us. Interdisciplinary work often means modifying the original design.*
 

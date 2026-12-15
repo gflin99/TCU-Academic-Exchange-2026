@@ -16,7 +16,7 @@ If I could bring back only three things, they would be these:
 
 ## Before I left
 
-I took a long way round. I studied pharmacy as an undergraduate. For my master's at Tatung, I grew the photosynthetic bacterium *Rhodobacter sphaeroides* in a 5-liter bioreactor to raise its carotenoid yield. In my PhD I use neural networks to predict where a fermentation is heading, co-advised by professors in bioprocess and electrical engineering.
+I took a long way round. I studied pharmacy as an undergraduate, then crossed into engineering for my master's at Tatung, where I grew the photosynthetic bacterium *Rhodobacter sphaeroides* in a 5-liter bioreactor to raise its carotenoid yield. In my PhD I use neural networks to predict where a fermentation is heading, co-advised by professors in bioprocess and electrical engineering.
 
 It was not my first exchange with Japan either. In 2024 and 2025 I joined two rounds of the iPBL program between Tatung and Osaka Institute of Technology (OIT), each 14 days of solving engineering problems with students from other cultures. Those trips taught me to collaborate. This one asked me to walk into an unfamiliar field and still ask good questions.
 

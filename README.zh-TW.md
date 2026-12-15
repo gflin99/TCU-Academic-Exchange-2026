@@ -38,8 +38,9 @@
 
 第二天早上十點，校門口的銀杏正黃，前面剛好有一條斑馬線。我們就仿照披頭四，一個接一個走了過去(然而我是導演，我掌鏡而沒入境)。
 
-<img src="images/04a-crosswalk.jpg" alt="仿披頭四過馬路，第一次" width="49%">
-<img src="images/04b-crosswalk.jpg" alt="仿披頭四過馬路，第二次" width="49%">
+<img src="images/04a-crosswalk.jpg" alt="仿披頭四過馬路，第一次" width="32%">
+<img src="images/04b-crosswalk.jpg" alt="仿披頭四過馬路，第二次" width="32%">
+<img src="images/04c-crosswalk.jpg" alt="仿披頭四過馬路，第三次" width="32%">
 
 *圖 4　披頭四是四個人，我們多了一個，還有一個在掌鏡。跨領域合作，難免要修改原始設計。*
 

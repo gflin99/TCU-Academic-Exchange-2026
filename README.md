@@ -4,7 +4,7 @@
 
 *December 6–10, 2026, Tokyo | Isaac Lin, PhD student, Tatung University*
 
-I usually grow bacteria. This time I went to Tokyo to watch other people grow crystals.
+I usually grow microorganisms. This time I went to Tokyo to watch other people grow crystals.
 
 I travelled with Prof. Y, Prof. Z and several fellow students to visit Prof. H's laboratory at Tokyo City University (TCU). The group works on two-dimensional materials, using chemical vapor deposition (CVD) to grow films a single atomic layer thick.
 
@@ -36,7 +36,7 @@ Anyone who runs experiments will notice that. Doing something a hundred times at
 
 ## The crosswalk at the gate
 
-At ten on the second morning, the ginkgo trees by the campus gate were bright yellow and there was a crosswalk right in front of them. So we did our version of the Beatles, walking across one after another.
+At ten on the second morning, the ginkgo trees by the campus gate were bright yellow and there was a crosswalk right in front of them. So we did our version of the Beatles, walking across one after another. (I was the director, though, so I stayed behind the camera and never made it into the shot.)
 
 <img src="images/04a-crosswalk.jpg" alt="Beatles-style crossing, take one" width="49%">
 <img src="images/04b-crosswalk.jpg" alt="Beatles-style crossing, take two" width="49%">
@@ -104,13 +104,13 @@ Inside the TCU library is a small grove enclosed in glass. The tree in the middl
 
 *Figure 7. Things grow in the library, too.*
 
-Everything I saw that week seemed to be about the same thing. Crystals grow in a furnace, bacteria grow in my bioreactor, and this tree grows in a library. They need entirely different conditions, but none of them can be rushed. All you can do is prepare the environment, then wait.
+Everything I saw that week seemed to be about the same thing. Crystals grow in a furnace, microorganisms grow in my bioreactor, and this beautifully tended tree grows in a library. They need entirely different conditions, but none of them can be rushed. All you can do is prepare the environment, then wait.
 
 A PhD is probably much the same.
 
 ## From Tokyo Big Sight to Shibuya
 
-On day three we visited SEMICON Japan at Tokyo Big Sight. For two days we had been looking at one layer of atoms. Now we were looking at the whole supply chain that turns those atoms into an industry.
+On day three we visited SEMICON Japan at Tokyo Big Sight. For two days we had been looking at one layer of atoms. Now we were looking at the whole supply chain that turns those atoms into an industry, along with the fields that extend from it.
 
 <img src="images/08-tokyo-big-sight.jpg" alt="Tokyo Big Sight" width="100%">
 
@@ -143,7 +143,7 @@ Before the trip I was set on finding a way to collaborate. Afterwards, I felt it
 2. **Write a one-page comparison of crystal growth and fermentation**, separating the modeling methods that can be shared from the mechanisms that cannot.
 3. **Look for common ground in hydrogen.** Researchers at TCU produce hydrogen from glucose and cellulose, and the photosynthetic bacteria I grew for my master's can produce it too. It is the most concrete topic so far.
 
-My thanks to Prof. H and the students in the laboratory for looking after us, to Prof. Y for turning a wait into a physics lesson, to Prof. Z for guiding us through every stop, and to S for the nightly conversations.
+My thanks to Prof. H and the students in the laboratory for looking after us, to Prof. Y for turning a wait into a physics lesson, to Prof. Z for guiding us through every stop, and to S, my roommate and travel companion, for the long conversations every night.
 
 ## Appendix: itinerary
 
